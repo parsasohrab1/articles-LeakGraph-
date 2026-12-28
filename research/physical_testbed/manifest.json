@@ -1,0 +1,38 @@
+{
+  "source": "Aghashahi, Sela & Banks. Dataset of Leak Simulations in Experimental Testbed Water Distribution System (2022). DOI 10.17632/tbrnp6vrnj.1",
+  "license": "CC BY 4.0",
+  "url": "https://data.mendeley.com/datasets/tbrnp6vrnj/1",
+  "files": [
+    {
+      "filename": "Accelerometer.zip",
+      "bytes": 459278311,
+      "sha256": "8d6b3aa2daa8aa1378cb4cd52058b764b9abe335d3f1972921e050ba4e9f9ed4",
+      "url": "https://data.mendeley.com/public-files/datasets/tbrnp6vrnj/files/30110f76-4804-4512-bca5-46b8e67dffaf/file_downloaded"
+    },
+    {
+      "filename": "Dynamic Pressure Sensor.zip",
+      "bytes": 562748973,
+      "sha256": "763823c41373312513e225bb742b8e6d01f9e47bb4e9127d7f73256ee32525f6",
+      "url": "https://data.mendeley.com/public-files/datasets/tbrnp6vrnj/files/3a8b5e09-0586-4f88-8202-337a53adc98c/file_downloaded"
+    },
+    {
+      "filename": "Hydrophone.zip",
+      "bytes": 63994754,
+      "sha256": "d070b62306e1146072bc6929c64203af95e2a1df21a52ce6d93fe1a75395a38d",
+      "url": "https://data.mendeley.com/public-files/datasets/tbrnp6vrnj/files/db8d1475-7cb4-4c60-b9e2-7d47a7d95971/file_downloaded"
+    },
+    {
+      "filename": "Python code to convert RAW acoustic data to pandas DataFrame.py",
+      "bytes": 1722,
+      "sha256": "3dd30f364804d4bfe0bea70ab057cbe5fba73083dcaf2dab3328208c63c0af02",
+      "url": "https://data.mendeley.com/public-files/datasets/tbrnp6vrnj/files/dc9d459b-ec6d-4a64-ab69-d2bac7396a5c/file_downloaded"
+    }
+  ],
+  "access_attempt": {
+    "date": "2026-12-28",
+    "metadata": "received",
+    "hydrophone": "HTTP 403 on official file download",
+    "downloaded_data": false,
+    "trained_model": false
+  }
+}
