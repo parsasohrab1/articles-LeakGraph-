@@ -1,0 +1,30 @@
+{
+  "research_only": true,
+  "source_local_directory": "research-data/portfolio-leakgraph/model_outputs",
+  "selected_artifact": "extra_trees.joblib",
+  "artifacts": [
+    {
+      "filename": "extra_trees.joblib",
+      "sha256": "430aec9074b5261dd9935363a05b0c48310e38ae15dc596d15b440b84b35781d",
+      "bytes": 374034,
+      "input_features": 24,
+      "selected": true
+    },
+    {
+      "filename": "hgb.joblib",
+      "sha256": "240074f189952dd6ad3c07241c4a273bfaba6dc1a2074e1fba9ea50316fd73af",
+      "bytes": 86273,
+      "input_features": 24,
+      "selected": false
+    },
+    {
+      "filename": "logistic.joblib",
+      "sha256": "a7e76c0c17ff9b1bb99195335e2698a9923ac5251cf44a3c5932fe2e365c0063",
+      "bytes": 1902,
+      "input_features": 24,
+      "selected": false
+    }
+  ],
+  "selected_repository_path": "models/extra_trees.joblib",
+  "dataset_repository_path": "data/WDSEventDB.zip"
+}

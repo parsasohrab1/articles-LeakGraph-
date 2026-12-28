@@ -1,0 +1,256 @@
+{
+  "dataset": "WDSEventDB official measured instrumented water-network testbed, DOI 10.5281/zenodo.17547955, CC BY 4.0",
+  "archive_sha256": "d1452c4a311f2c3132ddda1b78caab4c782f5c658553c5e32266cee230db459c",
+  "archive_md5": "4ac57517151a5958ebc2226954254f8d",
+  "files": {
+    "Leakage/LeakEvent1.xlsx": {
+      "rows": 1368,
+      "positive_labels": 828,
+      "sha256": "98f67224850fb7ea9cf55e14a2965e7eb7e7e76852d81cb5ae72380e769c61bf"
+    },
+    "Leakage/LeakEvent2.xlsx": {
+      "rows": 1385,
+      "positive_labels": 614,
+      "sha256": "37e3fecebc6a6f9b616dc5b8a2398f361bfc4ea877fd552681624519670f89ad"
+    },
+    "Leakage/LeakEvent3.xlsx": {
+      "rows": 1355,
+      "positive_labels": 696,
+      "sha256": "2d7b3ba14a5da931f9d13259aa044533d4db5acc076c19c284d4145288c6cac1"
+    },
+    "Clean/CleanData.xlsx": {
+      "rows": 9743,
+      "positive_labels": 0,
+      "sha256": "b1bb33ece43ca87267c84adcbddf3b5a44b098485d0fc3496cc5fd0668245bc1"
+    },
+    "Cyberattack/CyberEvent1-4.xlsx": {
+      "rows": 5869,
+      "positive_labels": 715,
+      "sha256": "4971d13475ab21d4805f78bcb9bbb8b18de6d8b552a54ed70d098099d94fc99e"
+    },
+    "Sensor Failure/SensorEvent1.xlsx": {
+      "rows": 1360,
+      "positive_labels": 177,
+      "sha256": "7874e4d5990bd8101dc6bd86476bc8cbabd7a986b220fd54f8f6e7385e4c0826"
+    },
+    "Sensor Failure/SensorEvent23.xlsx": {
+      "rows": 1362,
+      "positive_labels": 152,
+      "sha256": "465eb4e3ad5dba47d1e91399dae21ebde6e53c82e947c5794998d84bf0233d7f"
+    },
+    "Sensor Failure/SensorEvent45.xlsx": {
+      "rows": 1361,
+      "positive_labels": 159,
+      "sha256": "d8a825097ceb657574ac0e9ba9a1b802a5d4f5fe71faa9f7ffc888bece6ec955"
+    },
+    "Sensor Failure/SensorEvent67.xlsx": {
+      "rows": 1362,
+      "positive_labels": 122,
+      "sha256": "5b67ce752f54c0a0b4619ed0a30394dac942c621dff49ae098defd51f8c03c71"
+    }
+  },
+  "total_rows": 25165,
+  "leakage_workbook_rows": 4108,
+  "features": [
+    "Pressure 1 Out",
+    "Pressure 2 Out",
+    "Pressure 3 In",
+    "Pressure 4 In",
+    "Water Flow 1",
+    "Water Flow 2",
+    "Water Flow 3",
+    "Water Flow 4",
+    "Pressure 1 Out_mean10",
+    "Pressure 2 Out_mean10",
+    "Pressure 3 In_mean10",
+    "Pressure 4 In_mean10",
+    "Water Flow 1_mean10",
+    "Water Flow 2_mean10",
+    "Water Flow 3_mean10",
+    "Water Flow 4_mean10",
+    "Pressure 1 Out_diff1",
+    "Pressure 2 Out_diff1",
+    "Pressure 3 In_diff1",
+    "Pressure 4 In_diff1",
+    "Water Flow 1_diff1",
+    "Water Flow 2_diff1",
+    "Water Flow 3_diff1",
+    "Water Flow 4_diff1"
+  ],
+  "protocol": "LeakEvent1 train, LeakEvent2 validation, refit 1+2, LeakEvent3 separate held-out experimental run; only pressure/flow plus causal row-level features; control settings and labels excluded. All stress workbooks excluded from fitting and selection. Threshold 0.5 fixed.",
+  "validation": {
+    "logistic": {
+      "balanced_accuracy": 0.4915693904020752,
+      "f1": 0.0,
+      "auroc": 0.8916505067660343,
+      "average_precision": 0.7626042091747286,
+      "recall": 0.0,
+      "false_positive_rate": 0.016861219195849545,
+      "confusion_matrix": [
+        [
+          758,
+          13
+        ],
+        [
+          614,
+          0
+        ]
+      ]
+    },
+    "extra_trees": {
+      "balanced_accuracy": 0.5,
+      "f1": 0.0,
+      "auroc": 0.6453334854265158,
+      "average_precision": 0.4744167404842258,
+      "recall": 0.0,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": [
+        [
+          771,
+          0
+        ],
+        [
+          614,
+          0
+        ]
+      ]
+    },
+    "hgb": {
+      "balanced_accuracy": 0.5,
+      "f1": 0.0,
+      "auroc": 0.5,
+      "average_precision": 0.4433212996389892,
+      "recall": 0.0,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": [
+        [
+          771,
+          0
+        ],
+        [
+          614,
+          0
+        ]
+      ]
+    }
+  },
+  "selected_on_validation": "extra_trees",
+  "test": {
+    "logistic": {
+      "balanced_accuracy": 0.9006069802731411,
+      "f1": 0.9139855548260013,
+      "auroc": 0.9811125355379974,
+      "average_precision": 0.9769377267957248,
+      "recall": 1.0,
+      "false_positive_rate": 0.19878603945371776,
+      "confusion_matrix": [
+        [
+          528,
+          131
+        ],
+        [
+          0,
+          696
+        ]
+      ]
+    },
+    "extra_trees": {
+      "balanced_accuracy": 0.8454173425426892,
+      "f1": 0.8245901639344262,
+      "auroc": 0.9834497584288281,
+      "average_precision": 0.9808821956352223,
+      "recall": 0.7227011494252874,
+      "false_positive_rate": 0.03186646433990895,
+      "confusion_matrix": [
+        [
+          638,
+          21
+        ],
+        [
+          193,
+          503
+        ]
+      ]
+    },
+    "hgb": {
+      "balanced_accuracy": 0.9066342682224897,
+      "f1": 0.904047976011994,
+      "auroc": 0.9714322466991088,
+      "average_precision": 0.9675963808118025,
+      "recall": 0.8663793103448276,
+      "false_positive_rate": 0.05311077389984825,
+      "confusion_matrix": [
+        [
+          624,
+          35
+        ],
+        [
+          93,
+          603
+        ]
+      ]
+    },
+    "training_prevalence_baseline": {
+      "balanced_accuracy": 0.5,
+      "f1": 0.6786933203315456,
+      "auroc": 0.5,
+      "average_precision": 0.5136531365313654,
+      "recall": 1.0,
+      "false_positive_rate": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          659
+        ],
+        [
+          0,
+          696
+        ]
+      ]
+    }
+  },
+  "non_leak_stress": {
+    "Clean/CleanData.xlsx": {
+      "rows": 9743,
+      "alarm_fraction_all": 0.0,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": null
+    },
+    "Cyberattack/CyberEvent1-4.xlsx": {
+      "rows": 5869,
+      "alarm_fraction_all": 0.0008519338899301414,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": 0.006993006993006993
+    },
+    "Sensor Failure/SensorEvent1.xlsx": {
+      "rows": 1360,
+      "alarm_fraction_all": 0.0,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": 0.0
+    },
+    "Sensor Failure/SensorEvent23.xlsx": {
+      "rows": 1362,
+      "alarm_fraction_all": 0.0,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": 0.0
+    },
+    "Sensor Failure/SensorEvent45.xlsx": {
+      "rows": 1361,
+      "alarm_fraction_all": 0.0,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": 0.0
+    },
+    "Sensor Failure/SensorEvent67.xlsx": {
+      "rows": 1362,
+      "alarm_fraction_all": 0.0,
+      "alarm_fraction_label0": 0.0,
+      "alarm_fraction_label1": 0.0
+    }
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  },
+  "limits": "Only three leakage runs on one physical testbed. No locations or topology labels; no graph localization, field utility proof or calibrated operating false alarm guarantees. Label1 in other event categories is not a leak label. Do not equate workbook rows with independent observations or infer seconds."
+}
